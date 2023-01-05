@@ -50,6 +50,13 @@ We assume $V_{CC}$ is 9 V and Q1 is a NPN transistor, BC547B, you can look up th
 ![image](https://user-images.githubusercontent.com/57589120/210841155-381a170f-c050-4608-8b07-f2f64cf7692e.png)
 I think we might use $I_C$ 10 mA, maybe we can use 660 mV then. $V_B = \frac{9 - 0.66}{2} = 4.17 V$.
 1. Ok so $V_B = V_{CC} (\frac{R_2}{R_1 + R_2})$ gives us, $4.17 = 9 (\frac{R_2}{R_1 + R_2})$.\
-   Lets rewrite the formula and we get $R_2 = \frac{V_B R_1}{V_{CC} - V_B} = \frac{4.17 100000}{9 - 4.17} = $
-I want around 50 kOhm in input impedance so lets try with 100k for $R_1$. 
+   I want around 50 kOhm in input impedance so lets try with 100k for $R_1$.\
+   Lets rewrite the formula and we get $R_2 = \frac{V_B R_1}{V_{CC} - V_B} = \frac{4.17 * 100000}{9 - 4.17} = 86335$ Ohm.
+1. $R_E$: Well, we need $I_E$ from the datasheet:
+![image](https://user-images.githubusercontent.com/57589120/210849072-05e952c1-0ffc-4aec-a36b-d43e372cb8aa.png)
+There is no $I_E$ but $I_C$ is maximum 100 mA. That is fine because if you think about it, $I_E$ and $I_C$ will be very similar. So what shall we use? Well we need enough current for the load we attach, but also not good if we drain a battery if we are battery powered. I think 10 mA is a good start.
+We can always go back and change this if we are not happy with the final result.\
+$R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$ so now we get $R_E = \frac{V_B - V_{BE}}{I_E} = \frac{4.17 - 0.66}{0.01} = $
+
+
 
