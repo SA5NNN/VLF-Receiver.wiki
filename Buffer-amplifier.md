@@ -27,7 +27,7 @@ It can be designed using the following procedure:
 1. Use the fact that $V_B = V_{CC} (\frac{R_2}{R_1 + R_2})$ and assign either R1 or R2 a value to calculate the other. $R_1 \parallel R_2$ often sets $Z_{in}$ since $h_{fe} r_e + (h_{fe} + 1) R_E$ becomes very large. If you want 50 k Ohm, maybe guess $R_1 = 100 kOhm$.
 1. Calculate $R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$. Select $I_E$ from a datasheet, i.e. 10 mA.
 
-The capacitors C1 and C2 blocks DC but also form a first order analog high pass filter:
+The capacitors C1 and C2 blocks DC but also form a first order analog high pass filter:\
 ![HP-filter](https://user-images.githubusercontent.com/57589120/210835883-53978309-50e6-4403-bf66-c316b02ad896.png)
 Figure 2
 
