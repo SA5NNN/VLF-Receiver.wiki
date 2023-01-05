@@ -57,6 +57,10 @@ I think we might use $I_C$ 10 mA, maybe we can use 660 mV then. $V_B = \frac{9 -
 There is no $I_E$ but $I_C$ is maximum 100 mA. That is fine because if you think about it, $I_E$ and $I_C$ will be very similar. So what shall we use? Well we need enough current for the load we attach, but also not good if we drain a battery if we are battery powered. I think 10 mA is a good start.
 We can always go back and change this if we are not happy with the final result.\
 $R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$ so now we get $R_E = \frac{V_B - V_{BE}}{I_E} = \frac{4.17 - 0.66}{0.01} = 351$ Ohm.
+1. We now have all resistors, $R_1 = 100$ kOhm, $R_1 = 86$ kOhm and $R_E = 350$ Ohm. With this information we can actually do some usefull calculations of the amplifier and get to know it. This is also needed for the capacitor calculations that still remains to do. For unloaded impedance we need some more info from the datasheet, e.g. $h_{fe}$ and $r_e (=\frac{0.025 V}{I_E})$.
 
+1. Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{fe} + 1) R_E = 100k \parallel 86k \parallel 330 * $ \
+1. Unloaded output impedance $Z_{out} = R_E \parallel r_e$ where $r_e$ is the internal base-emitter junction resistance.\
+   -> $r_e \approx \frac{0.025}{I_E}$, this requires transistor Q-point set correctly and room temprature.
 
 
