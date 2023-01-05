@@ -11,4 +11,12 @@ Consider the following circuit:
 ![Buffer](https://user-images.githubusercontent.com/57589120/210811595-13c08be1-f5a1-4fa1-8ebc-4fe4d9f7087b.png)
 Figure 1
 
-Hello
+C1 and C2 block DC from our circuit but allows the signal to buffer in and out.
+Q1 is a NPN transistor such as BC547B.
+R1 and R2 are a bias network for setting the Q point or quiescent point for the base of Q1.
+Re limits the current Ic.
+
+The transistor circuit is called emitter follower, voltage follower och common collector. It's amplification is slightly below one, but is considered to have unity gain, that is 1x amplification.
+
+Unloaded input impedance $Z_in = $R_1 \parallel: R_2 \parallel: (hFE + 1)R_E$
+
