@@ -36,6 +36,6 @@ At $f_c$ 70.7% of the source voltage has been filtered away. Since they act as h
 We can rewrite the formula as $C = \frac{1}{2 \pi R f_c}$, we can then design the capacitors as:
 
 1. $C1 = \frac{1}{2 \pi Z_{in} f_c}$ and
-1. $C2 = \frac{1}{2 \pi Z_{out} f_c}$
+1. $C2 = \frac{1}{2 \pi Z_{out} f_c}$\
 You need to decide what frequence you want and maybe add a small margin by using a somewhat smaller value of $f_c$.
 
