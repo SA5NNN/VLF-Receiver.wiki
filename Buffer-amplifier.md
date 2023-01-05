@@ -65,7 +65,7 @@ $= 100k \parallel 86k \parallel 117k = 33$ kOhm.
 1. Unloaded output impedance $Z_{out} = R_E \parallel r_e = 350 \parallel \frac{0.025}{0.01} = 350 \parallel 2.5 = 2.48$ Ohm.
 1. Next we take a look at input cap C1, we know $C1 = \frac{1}{2 \pi Z_{in} f_c}$ but what is $f_c$, I design for SAQ, so 17.2 kHz is my center frequency. I'd like to go as low as 5 kHz and then I think I also have a bit of margin, that gives $C1 = \frac{1}{2 \pi * 33000 * 5000} = 965$ pF.\
 965 pF is almost 1 nF and pretty small, lets test something a bit bigger, 100 nF for example gives us $f_c$ of 48 Hz. That is definatly low enough, we can go with such a normal cap and still be able to hear att the way down to 5 Hz, so let's go for C1 = 100 nF.
-1. $C1 = \frac{1}{2 \pi Z_{out} f_c} = \frac{1}{2 \pi * 2.48 * 5000} = 965$
+1. $C1 = \frac{1}{2 \pi Z_{out} f_c} = \frac{1}{2 \pi * 2.48 * 5000} = 1.3 \microF$
 
 
 
