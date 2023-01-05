@@ -1,4 +1,4 @@
-# Buffer amplifier circuit using BJT
+## Buffer amplifier circuit using BJT
 
 The buffer amplifier creates a relatively high input impedance and low output impedance. This avoids the problem in electronics when low impedance
 loads the output of another circuit such that it does not function as designed. In other words it provides impedance matching.
@@ -38,4 +38,16 @@ We can rewrite the formula as $C = \frac{1}{2 \pi R f_c}$, we can then design th
 1. $C1 = \frac{1}{2 \pi Z_{in} f_c}$ and
 1. $C2 = \frac{1}{2 \pi Z_{out} f_c}$\
 You need to decide what frequence you want and maybe add a small margin by using a somewhat smaller value of $f_c$.
+
+## An example
+Lets look at a real world example and se if we can use the guide above. Lets first consider figure 1:
+
+![Buffer](https://user-images.githubusercontent.com/57589120/210811595-13c08be1-f5a1-4fa1-8ebc-4fe4d9f7087b.png)
+
+We assume $V_{CC}$ is 9 V and Q1 is a NPN transistor, BC547B, you can look up the datasheet yourself and follow along.
+
+1. First we set Q point, $V_{BE}$ from datasheet:
+![image](https://user-images.githubusercontent.com/57589120/210841155-381a170f-c050-4608-8b07-f2f64cf7692e.png)
+I think we might use $I_C$ 10 mA, maybe we can use 660 mV then. $V_B = \frac{9 - 0.66}{2} = 4.17 V$.
+1. Ok so $V_B = V_{CC} (\frac{R_2}{R_1 + R_2})$ gives us, $4.17 = 9 (\frac{R_2}{R_1 + R_2})$.
 
