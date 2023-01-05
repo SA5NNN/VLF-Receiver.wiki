@@ -67,6 +67,17 @@ $= 100k \parallel 86k \parallel 117k = 33$ kOhm.
 965 pF is almost 1 nF and pretty small, lets test something a bit bigger, 100 nF for example gives us $f_c$ of 48 Hz. That is definatly low enough, we can go with such a normal cap and still be able to hear att the way down to 5 Hz, so let's go for C1 = 100 nF.
 1. Analogically $C2 = \frac{1}{2 \pi Z_{out} f_c} = \frac{1}{2 \pi * 2.48 * 5000} = 1.3 \mu F$. 1.3 uF is not much either, what happens if we choose something a bit larger here also, lets say 22 uF. Wthen get $f_c = 2917$ Hz. This is not five hearz but a lot more margin to 5kHz. We select 22 uF for C2.
 
+Ok, so the design is done, we have the following component values:
+R1 = 100 kOhm
+R2 = 86 kOhm
+Re = 350 Ohm
+C1 = 100 nF
+C2 = 22 uF
 
+We calculate from these component:
+Zin = 33 kOhm
+Zout = 2 Ohm
+Cutoff frequencies 48 Hz on input and 2.9 kHz on the output.
+Voltage gain is $R_e$/($r_e$ + $R_e$) = 351 / (2 + 351) = 0.994, very close to unity gain.
 
-
+In the calculations you may have noticed that certain terms add very little, almost nothing, to the end result. If may be pratical to rewrite those formulas so that they are easier to use. E.g. $Z_{in}$ has $h_{fe}$ + 1, but $h_{fe}$ is always a few hundred, so adding 1 before multiplying adds very little. Also the term $h_{fe}$ * $r_e$ adds very little compared to the $h_{fe}$ * $R_e$ so you may want to skip that as well. For $Z_{out}$ one observes that $r_e$ << $R_e$, here 2 vs 351. Therefore $Z_{out}$ could be written simply as $r_e$.
