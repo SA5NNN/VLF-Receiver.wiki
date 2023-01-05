@@ -31,6 +31,7 @@ The capacitors C1 and C2 blocks DC but also form a first order analog high pass 
 ![HP-filter](https://user-images.githubusercontent.com/57589120/210835883-53978309-50e6-4403-bf66-c316b02ad896.png)
 Figure 2
 
-The cutoff frequency $f_c = \frac{1}{2 \pi R C}$ where C are C1 and R $Z_{in}$ and for C2 R is $Z_{in}$. At $f_c$ 70.7% of the source voltage has been filtered away. Since they as as high pass filters, $f_c$ must be below the frequence of the signals we are interested in, otherwise if $f_c$ is higer it will filter away anything lower.
+The cutoff frequency $f_c = \frac{1}{2 \pi R C}$. For the input side C is C1 and R is $Z_{in}$ and for the output side C is C2 and R is $Z_{out}$.\
+At $f_c$ 70.7% of the source voltage has been filtered away. Since they act as high pass filters, $f_c$ must be below the frequence of the signals we are interested in, otherwise if $f_c$ is higher it will filter away the signal of interest.
 
 
