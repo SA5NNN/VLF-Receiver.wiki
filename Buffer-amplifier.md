@@ -22,3 +22,6 @@ Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{
 Unloaded output impedance $Z_{out} = R_E \parallel r_e$ where $r_e$ is the internal base-emitter junction resistance.\
    -> $r_e \approx \frac{0.025}{I_E}$, this requires transistor Q-point set correctly and room temprature.
 
+It can be designed using the following procedure:
+1. Calulate $V_B$ as $\frac{V_{CC} - V_{BE}}{2}$, this gives the Q-point or quiescent point a DC bias to allow the input signal the maximum swing. $V_{BE}$ can be had from the datasheet. It is usually around 0.7 V (a junction voltage drop).
+1. Use the fact that $V_B = V_{CC} (\frac{R_2}{R_1 + R_2})$
