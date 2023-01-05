@@ -60,7 +60,8 @@ $R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$ so now we get $R_E = \frac{V_
 1. We now have all resistors, $R_1 = 100$ kOhm, $R_1 = 86$ kOhm and $R_E = 350$ Ohm. With this information we can actually do some usefull calculations of the amplifier and get to know it. This is also needed for the capacitor calculations that still remains to do. For unloaded impedance we need some more info from the datasheet, e.g. $h_{fe}$ and $r_e (=\frac{0.025 V}{I_E})$. $I_E = 10$ mA we already decided from the datasheet above.
 ![image](https://user-images.githubusercontent.com/57589120/210852778-4c39b2a3-e0d0-4812-91a5-c718ae875867.png)
 We have type B transistor, $h_{fe}$ is typically 330, lets use that.
-1. Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{fe} + 1) R_E = 100k \parallel 86k \parallel 330 \frac{0.025}{0.01} + (330 + 1)351 = 100k \parallel 86k \parallel 117k =$
+1. Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{fe} + 1) R_E = 100k \parallel 86k \parallel 330 \frac{0.025}{0.01} + (330 + 1)351 =$\
+$= 100k \parallel 86k \parallel 117k = 33$ kOhm.
 1. Unloaded output impedance $Z_{out} = R_E \parallel r_e$ where $r_e$ is the internal base-emitter junction resistance.\
    -> $r_e \approx \frac{0.025}{I_E}$, this requires transistor Q-point set correctly and room temprature.
 
