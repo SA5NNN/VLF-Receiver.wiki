@@ -56,7 +56,7 @@ I think we might use $I_C$ 10 mA, maybe we can use 660 mV then. $V_B = \frac{9 -
 ![image](https://user-images.githubusercontent.com/57589120/210849072-05e952c1-0ffc-4aec-a36b-d43e372cb8aa.png)
 There is no $I_E$ but $I_C$ is maximum 100 mA. That is fine because if you think about it, $I_E$ and $I_C$ will be very similar. So what shall we use? Well we need enough current for the load we attach, but also not good if we drain a battery if we are battery powered. I think 10 mA is a good start.
 We can always go back and change this if we are not happy with the final result.\
-$R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$ so now we get $R_E = \frac{V_B - V_{BE}}{I_E} = \frac{4.17 - 0.66}{0.01} = $
+$R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$ so now we get $R_E = \frac{V_B - V_{BE}}{I_E} = \frac{4.17 - 0.66}{0.01} = 351$ Ohm.
 
 
 
