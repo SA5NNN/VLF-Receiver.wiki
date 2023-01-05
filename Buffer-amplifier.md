@@ -62,7 +62,7 @@ $R_E = \frac{V_E}{I_E}$ where $V_E = V_B - V_{BE}$ so now we get $R_E = \frac{V_
 We have type B transistor, $h_{fe}$ is typically 330, lets use that.
 1. Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{fe} + 1) R_E = 100k \parallel 86k \parallel 330 \frac{0.025}{0.01} + (330 + 1)351 =$\
 $= 100k \parallel 86k \parallel 117k = 33$ kOhm.
-1. Unloaded output impedance $Z_{out} = R_E \parallel r_e$ where $r_e$ is the internal base-emitter junction resistance.\
-   -> $r_e \approx \frac{0.025}{I_E}$, this requires transistor Q-point set correctly and room temprature.
+1. Unloaded output impedance $Z_{out} = R_E \parallel r_e = 350 \parallel \frac{0.025}{0.01} = 350 \parallel 2.5 = 2.48$ Ohm.
+
 
 
