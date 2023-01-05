@@ -74,10 +74,10 @@ Re = 350 Ohm
 C1 = 100 nF
 C2 = 22 uF
 
-We calculate from these component:
-Zin = 33 kOhm
-Zout = 2 Ohm
-Cutoff frequencies 48 Hz on input and 2.9 kHz on the output.
-Voltage gain is $R_e$/($r_e$ + $R_e$) = 351 / (2 + 351) = 0.994, very close to unity gain.
+We calculate from these component:\
+Zin = 33 kOhm\
+Zout = 2 Ohm\
+Cutoff frequencies 48 Hz on input and 2.9 kHz on the output.\
+Voltage gain is $R_e$/($r_e$ + $R_e$) = 351 / (2 + 351) = 0.994, very close to unity gain.\
 
 In the calculations you may have noticed that certain terms add very little, almost nothing, to the end result. If may be pratical to rewrite those formulas so that they are easier to use. E.g. $Z_{in}$ has $h_{fe}$ + 1, but $h_{fe}$ is always a few hundred, so adding 1 before multiplying adds very little. Also the term $h_{fe}$ * $r_e$ adds very little compared to the $h_{fe}$ * $R_e$ so you may want to skip that as well. For $Z_{out}$ one observes that $r_e$ << $R_e$, here 2 vs 351. Therefore $Z_{out}$ could be written simply as $r_e$.
