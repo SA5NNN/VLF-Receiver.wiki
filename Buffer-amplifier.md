@@ -16,7 +16,7 @@ Q1 is a NPN transistor such as BC547B.
 R1 and R2 are a bias network for setting the Q point or quiescent point for the base of Q1.
 Re limits the current Ic.
 
-The transistor circuit is called emitter follower, voltage follower och common collector. It's amplification is slightly below one, but is considered to have unity gain, that is 1x amplification.
+The transistor circuit is called emitter follower, voltage follower or common collector. It's amplification is slightly below one, but is considered to have unity gain, that is 1x amplification.
 
 Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{fe} + 1) R_E$ where $h_{fe}$ denotes the small signal current gain.\
 Unloaded output impedance $Z_{out} = R_E \parallel r_e$ where $r_e$ is the internal base-emitter junction resistance.\
