@@ -63,7 +63,7 @@ We have type B transistor, $h_{fe}$ is typically 330, lets use that.
 1. Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e + (h_{fe} + 1) R_E = 100k \parallel 86k \parallel 330 \frac{0.025}{0.01} + (330 + 1)351 =$\
 $= 100k \parallel 86k \parallel 117k = 33$ kOhm.
 1. Unloaded output impedance $Z_{out} = R_E \parallel r_e = 350 \parallel \frac{0.025}{0.01} = 350 \parallel 2.5 = 2.48$ Ohm.
-1. Next we take a look at input cap C1, we know $C1 = \frac{1}{2 \pi Z_{in} f_c}$ but what is $f_c$, I design for SAQ, so 17.2 kHz is my center frequency. I'd like to go as low as 5 kHz and then I think I also have a bit of margin, that gives $C1 = \frac{1}{2 \pi*33000*5000} = 965$ pF.
+1. Next we take a look at input cap C1, we know $C1 = \frac{1}{2 \pi Z_{in} f_c}$ but what is $f_c$, I design for SAQ, so 17.2 kHz is my center frequency. I'd like to go as low as 5 kHz and then I think I also have a bit of margin, that gives $C1 = \frac{1}{2 \pi * 33000 * 5000} = 965$ pF.
 
 
 
