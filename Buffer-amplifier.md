@@ -18,7 +18,7 @@ Re limits the current Ic.
 
 The transistor circuit is called emitter follower, voltage follower och common collector. It's amplification is slightly below one, but is considered to have unity gain, that is 1x amplification.
 
-Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel (h_{fe} + 1) R_E$ where $h_{fe}$ denotes the small signal current gain.\
-Unloaded output impedance $Z_{out} = R_E \parallel r_E$ where $r_e$ is the internal base emitter resistance.\
- -> $r_e \approx \frac{25}{I_E}$, this is usually VERY small. and in $Z_{in}$ calculation we have disregarded it entirely.
+Unloaded input impedance $Z_{in} = R_1 \parallel R_2 \parallel h_{fe} r_e (h_{fe} + 1) R_E$ where $h_{fe}$ denotes the small signal current gain.\
+Unloaded output impedance $Z_{out} = R_E \parallel r_e$ where $r_e$ is the internal base-emitter junction resistance.\
+   -> $r_e \approx \frac{0.025}{I_E}$, this is usually VERY small. and in $Z_{in}$ calculation we have disregarded it entirely.
 
