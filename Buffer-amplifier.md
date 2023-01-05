@@ -18,5 +18,5 @@ Re limits the current Ic.
 
 The transistor circuit is called emitter follower, voltage follower och common collector. It's amplification is slightly below one, but is considered to have unity gain, that is 1x amplification.
 
-Unloaded input impedance $Z_{in} = R_1 \parallel: R_2 \parallel: (h_{FE} + 1) R_E$
+Unloaded input impedance $Z_{in} = R_1 \parallel: R_2 \parallel: (h_{fe} + 1) R_E$ where $h_{fe}$ denotes the small signal current gain.
 
