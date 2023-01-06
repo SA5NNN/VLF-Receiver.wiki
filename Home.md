@@ -4,6 +4,8 @@ Before the story of the VLF receiver, a few links that may be useful when you re
 
 [[Designing a buffer amplifier using a BJT|Buffer amplifier]]
 
+[[The ferrite rod antenna|Resonant ferrite rod antenna]]
+
 [[VLF receiver schematics|https://github.com/SA5NNN/VLF-Receiver/tree/main/KiCad%20schematic/VLF%20Amplifier%201.0]]
 
 
