@@ -9,4 +9,8 @@ MOSFET signal input is on the gate, and the gate is isolated on the substrate, y
 
 Voltage gain: $A_V = - \frac{g_m R_D}{1+g_m R_S}$ where $g_m$ is the transconductance or transfer admittance (Y), the change in output current caused by a certain change in input voltage.\
 Input inpedance: $Z_{in} = \infty$\
-Output inpedance: $Z_{out} = R_D$\
+Output inpedance: $Z_{out} = R_D$
+
+
+## An example
+Lets consider Pauls construction where non-essential components are removed for simplicity:
