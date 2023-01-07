@@ -6,11 +6,9 @@ Refere to the full schematics here:
 [[VLF receiver schematics|https://github.com/SA5NNN/VLF-Receiver/tree/main/KiCad%20schematic/VLF%20Amplifier%201.0]]
 
 And the relevant functional blocks here:\
-[[The ferrite rod antenna|Resonant ferrite rod antenna]]
-
-[[The amplifier|Amplifier]]
-
-[[Designing a buffer amplifier using a BJT|Buffer amplifier]]
+[[The ferrite rod antenna|Resonant ferrite rod antenna]]\
+[[The amplifier|Amplifier]]\
+[[Designing a buffer amplifier using a BJT|Buffer amplifier]]\
 
 KiCad schematics and docs for a VLF receiver aimed at 17.2 kHz SAQ reception.
 
