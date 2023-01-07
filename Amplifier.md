@@ -17,7 +17,7 @@ We have the following values for small signals at low frequencies:
 Voltage gain: $A_V = - \frac{g_m R_d}{1+g_m R_s}$ where $g_m$ is the transconductance or transfer admittance (Y), the change in output current caused by a certain change in input voltage.\
 If not swamped: $A_V = -g_m R_d$
 
-Unloaded input inpedance: $Z_{in} = R_g \parallel R_{GS}$ where $R_{GS} \approx \infty$\ $\approx R_g$
+Unloaded input inpedance: $Z_{in} = R_g \parallel R_{GS} \approx R_g$ since $R_{GS}$, the input resistance is very large ($10^12$) \
 Unloaded output inpedance: $Z_{out} = R_d$
 
 ## An example
