@@ -7,4 +7,6 @@ This circuit is known as common source amplifier. The specific one that Paul use
 
 MOSFET signal input is on the gate, and the gate is isolated on the substrate, you can expect several GOhm of resistance! Therefore we have a gate current of 0. The BJT relies on current amplification, but MOSFET has no current in, so relies on voltage amplification. We have the following values for small signals at low frequencies:
 
-Voltage gain: $A_V = - \frac{g_m R_D}{1+g_m R_S}$ where $g_m$ is the transconductance
+Voltage gain: $A_V = - \frac{g_m R_D}{1+g_m R_S}$ where $g_m$ is the transconductance or transfer admittance (Y), the change in output current caused by a certain change in input voltage.
+Input inpedance: $Z_{in} = \inf$
+Output inpedance: $Z_{out} = R_D$
