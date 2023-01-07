@@ -14,3 +14,9 @@ Output inpedance: $Z_{out} = R_D$
 
 ## An example
 Lets consider Pauls construction where non-essential components are removed for simplicity:
+
+![image](https://user-images.githubusercontent.com/57589120/211158297-f1bb9f5f-e3aa-4203-9d4c-1571f8540d10.png)\
+Figure 2
+
+
+
